@@ -1,0 +1,1945 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hüquqi Lüğət - Professional</title>
+    <meta name="description" content="Azərbaycan dilində ən geniş hüquqi terminlər lüğəti - 150+ termin">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiSMO8cXVxaSBMw7zGZ8OpdCIsInNob3J0X25hbWUiOiJMw7zGZ8OpdCIsInN0YXJ0X3VybCI6Ii8iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImJhY2tncm91bmRfY29sb3IiOiIjNjY3ZWVhIiwidGhlbWVfY29sb3IiOiIjNjY3ZWVhIn0=">
+    
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --primary-color: #667eea;
+            --secondary-color: #764ba2;
+            --success-color: #4CAF50;
+            --error-color: #f44336;
+            --warning-color: #ff9800;
+            --text-dark: #333;
+            --text-light: #666;
+            --background-light: #fafafa;
+            --border-color: #e0e0e0;
+            --shadow-soft: 0 10px 30px rgba(0,0,0,0.1);
+            --shadow-strong: 0 20px 40px rgba(0,0,0,0.15);
+            --border-radius: 15px;
+            --border-radius-small: 8px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--primary-gradient);
+            min-height: 100vh;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>') repeat;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-100px); }
+        }
+
+        .header h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            margin-bottom: 15px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header .version {
+            background: rgba(255,255,255,0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-top: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Stats Cards */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 25px 20px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary-gradient);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-strong);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Search Section */
+        .search-section {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-soft);
+            position: relative;
+        }
+
+        .search-container {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        #axtarishInput {
+            flex: 1;
+            min-width: 280px;
+            padding: 18px 25px;
+            border: 2px solid var(--border-color);
+            border-radius: var(--border-radius);
+            font-size: 16px;
+            outline: none;
+            transition: var(--transition);
+            background: var(--background-light);
+            font-weight: 500;
+        }
+
+        #axtarishInput:focus {
+            border-color: var(--primary-color);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            transform: translateY(-2px);
+        }
+
+        #axtarishInput::placeholder {
+            color: #999;
+            font-weight: 400;
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 18px 30px;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            min-height: 54px;
+        }
+
+        .btn-primary {
+            background: var(--primary-gradient);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f8f9fa;
+            color: var(--primary-color);
+            border: 2px solid #e9ecef;
+        }
+
+        .btn-success {
+            background: var(--success-color);
+            color: white;
+        }
+
+        .btn-error {
+            background: var(--error-color);
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .btn:active {
+            transform: translateY(-1px);
+        }
+
+        .btn-small {
+            padding: 8px 16px;
+            font-size: 13px;
+            border-radius: var(--border-radius-small);
+            min-height: auto;
+        }
+
+        /* Advanced Search */
+        .advanced-search {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 20px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .filter-row {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .filter-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-group label {
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .filter-group select {
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-small);
+            background: white;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-dark);
+            backdrop-filter: blur(10px);
+        }
+
+        .tab.active {
+            background: white;
+            color: var(--primary-color);
+            box-shadow: var(--shadow-soft);
+            transform: translateY(-2px);
+        }
+
+        .tab:hover:not(.active) {
+            background: white;
+            transform: translateY(-1px);
+        }
+
+        /* Content Section */
+        .content-section {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-soft);
+            min-height: 300px;
+        }
+
+        /* Results */
+        .result {
+            padding: 30px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: var(--border-radius);
+            margin-top: 25px;
+            font-size: 16px;
+            line-height: 1.8;
+            border-left: 5px solid var(--primary-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result.error {
+            background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+            border-left-color: var(--error-color);
+            color: #c62828;
+        }
+
+        .result.success {
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+            border-left-color: var(--success-color);
+            color: #2e7d32;
+        }
+
+        .result::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+        }
+
+        /* Term Display */
+        .term-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .term-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-transform: capitalize;
+            margin: 0;
+        }
+
+        .term-actions {
+            display: flex;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .term-definition {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .term-meta {
+            padding: 20px;
+            background: rgba(102, 126, 234, 0.05);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(102, 126, 234, 0.1);
+            margin-top: 20px;
+        }
+
+        .term-category {
+            display: inline-block;
+            background: var(--primary-gradient);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        /* List Items */
+        .history-item, .favorite-item, .term-item {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: var(--border-radius);
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid transparent;
+            gap: 15px;
+        }
+
+        .history-item:hover, .favorite-item:hover, .term-item:hover {
+            background: #e9ecef;
+            transform: translateX(8px);
+            border-color: var(--primary-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .item-content {
+            flex: 1;
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            text-transform: capitalize;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        .item-description {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .item-meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 8px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 8px;
+            flex-shrink: 0;
+            align-items: flex-start;
+        }
+
+        /* Suggestions */
+        .suggestions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .suggestion-chip {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .suggestion-chip:hover {
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Empty States */
+        .empty-state {
+            text-align: center;
+            color: #999;
+            padding: 60px 20px;
+        }
+
+        .empty-state .icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        .empty-state h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .empty-state p {
+            font-size: 14px;
+            max-width: 400px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Floating Action Button */
+        .floating-buttons {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1000;
+        }
+
+        .floating-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-gradient);
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 12px 35px rgba(102, 126, 234, 0.6);
+        }
+
+        .floating-btn.secondary {
+            background: var(--success-color);
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
+        }
+
+        .floating-btn.secondary:hover {
+            box-shadow: 0 12px 35px rgba(76, 175, 80, 0.6);
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Install Prompt */
+        .install-prompt {
+            background: var(--success-color);
+            color: white;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-bottom: 25px;
+            text-align: center;
+            display: none;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .install-prompt.show {
+            display: block;
+            animation: slideDown 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes slideDown {
+            from { 
+                transform: translateY(-100%); 
+                opacity: 0; 
+            }
+            to { 
+                transform: translateY(0); 
+                opacity: 1; 
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .search-section, .content-section {
+                padding: 25px 20px;
+                margin-bottom: 20px;
+                border-radius: 20px;
+            }
+
+            .search-container {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            #axtarishInput {
+                min-width: 100%;
+            }
+
+            .tabs {
+                justify-content: center;
+                overflow-x: auto;
+                padding-bottom: 5px;
+            }
+
+            .tab {
+                flex-shrink: 0;
+                min-width: 120px;
+                text-align: center;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .floating-buttons {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 18px;
+            }
+
+            .term-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .history-item, .favorite-item, .term-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            .action-buttons {
+                width: 100%;
+                justify-content: flex-end;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 20px 15px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+
+        /* Dark Mode Support */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --text-dark: #e0e0e0;
+                --text-light: #b0b0b0;
+                --background-light: #2d2d2d;
+                --border-color: #404040;
+            }
+
+            body {
+                background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            }
+
+            .search-section, .content-section, .stat-card {
+                background: #1a1a1a;
+                color: #e0e0e0;
+            }
+
+            #axtarishInput {
+                background: #2d2d2d;
+                color: #e0e0e0;
+                border-color: #404040;
+            }
+
+            #axtarishInput::placeholder {
+                color: #888;
+            }
+
+            .result {
+                background: linear-gradient(135deg, #2d2d2d 0%, #404040 100%);
+                color: #e0e0e0;
+            }
+
+            .history-item, .favorite-item, .term-item {
+                background: #2d2d2d;
+                color: #e0e0e0;
+            }
+
+            .tab {
+                background: rgba(255,255,255,0.1);
+                color: #e0e0e0;
+            }
+
+            .tab.active {
+                background: rgba(255,255,255,0.2);
+                color: var(--primary-color);
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .floating-buttons,
+            .tabs,
+            .suggestions,
+            .action-buttons,
+            .install-prompt {
+                display: none !important;
+            }
+
+            body {
+                background: white !important;
+                color: black !important;
+            }
+
+            .search-section,
+            .content-section {
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <!-- Install Prompt -->
+    <div class="install-prompt" id="installPrompt">
+        📱 Bu tətbiqi telefonunuza quraşdırın! 
+        <div style="margin-top: 10px;">
+            <button class="btn btn-small btn-secondary" onclick="installApp()">📥 Quraşdır</button>
+            <button class="btn btn-small" style="background: rgba(255,255,255,0.2); color: white;" onclick="dismissInstall()">✖️ Bağla</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>⚖️ Hüquqi Lüğət</h1>
+        <p>Azərbaycanın ən geniş hüquqi terminlər bazası</p>
+        <div class="version">v2.0 Professional</div>
+    </div>
+
+    <div class="container">
+        <!-- Statistics -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalTerms">150</div>
+                <div class="stat-label">Termin</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="searchCount">0</div>
+                <div class="stat-label">Axtarış</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="favoriteCount">0</div>
+                <div class="stat-label">Favori</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="categoryCount">12</div>
+                <div class="stat-label">Kateqoriya</div>
+            </div>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="axtarishInput" placeholder="🔍 Hüquqi termin axtar... (məs: müqavilə, məhkəmə, vəkil)">
+                <button class="btn btn-primary" id="axtarButton">
+                    <span class="loading" id="loadingSpinner" style="display: none;"></span>
+                    <span id="searchText">🔍 Axtar</span>
+                </button>
+                <button class="btn btn-secondary" id="clearButton">🗑️ Təmizlə</button>
+                <button class="btn btn-secondary" id="advancedToggle">⚙️ Ətraflı</button>
+            </div>
+
+            <!-- Advanced Search -->
+            <div class="advanced-search" id="advancedSearch" style="display: none;">
+                <h4 style="margin-bottom: 15px;">🔍 Ətraflı Axtarış</h4>
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label>Kateqoriya:</label>
+                        <select id="categoryFilter">
+                            <option value="">Hamısı</option>
+                            <option value="məhkəmə">Məhkəmə</option>
+                            <option value="müqavilə">Müqavilə</option>
+                            <option value="mülkiyyət">Mülkiyyət</option>
+                            <option value="cinayət">Cinayət</option>
+                            <option value="əmək">Əmək</option>
+                            <option value="vergi">Vergi</option>
+                            <option value="bank">Bank</option>
+                            <option value="sığorta">Sığorta</option>
+                            <option value="patent">Patent</option>
+                            <option value="notariat">Notariat</option>
+                            <option value="icra">İcra</option>
+                            <option value="konstitusiya">Konstitusiya</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Çeşidləmə:</label>
+                        <select id="sortFilter">
+                            <option value="alphabetical">Əlifba sırası</option>
+                            <option value="popular">Populyarlıq</option>
+                            <option value="recent">Yeni əlavələr</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-row">
+                    <button class="btn btn-primary btn-small" onclick="applyFilters()">🔍 Filtrlə</button>
+                    <button class="btn btn-secondary btn-small" onclick="resetFilters()">🔄 Sıfırla</button>
+                </div>
+            </div>
+
+            <!-- Suggestions -->
+            <div class="suggestions" id="suggestions"></div>
+
+            <!-- Search Results -->
+            <div id="neticeDiv" class="result" style="display: none;">
+                <!-- Nəticələr burada göstəriləcək -->
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab active" data-tab="search">🔍 Axtarış</button>
+            <button class="tab" data-tab="history">📝 Tarixçə</button>
+            <button class="tab" data-tab="favorites">⭐ Favoritlər</button>
+            <button class="tab" data-tab="categories">🏷️ Kateqoriyalar</button>
+            <button class="tab" data-tab="all">📚 Hamısı</button>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content-section">
+            <!-- Search Content -->
+            <div id="searchContent" class="tab-content active">
+                <div class="empty-state">
+                    <div class="icon">🔍</div>
+                    <h3>Axtarışa başlayın</h3>
+                    <p>Yuxarıdakı axtarış xanasına hüquqi termin yazın və ya aşağıdakı məsləhətlərdən istifadə edin</p>
+                    <div style="margin-top: 25px;">
+                        <button class="btn btn-primary btn-small" onclick="getRandomTerm()">🎲 Təsadüfi termin</button>
+                        <button class="btn btn-secondary btn-small" onclick="showPopularTerms()">🔥 Populyar terminlər</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Content -->
+            <div id="historyContent" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: 20px;">📝 Axtarış Tarixçəsi</h3>
+                <div id="historyList">
+                    <div class="empty-state">
+                        <div class="icon">📝</div>
+                        <h3>Hələ heç bir axtarış aparılmayıb</h3>
+                        <p>Terminlər axtardıqca burada görünəcək</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Favorites Content -->
+            <div id="favoritesContent" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: 20px;">⭐ Favori Terminlər</h3>
+                <div id="favoritesList">
+                    <div class="empty-state">
+                        <div class="icon">⭐</div>
+                        <h3>Hələ favori yoxdur</h3>
+                        <p>Bəyəndiyiniz terminləri ⭐ düyməsi ilə favorilərə əlavə edin</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories Content -->
+            <div id="categoriesContent" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: 20px;">🏷️ Kateqoriyalar</h3>
+                <div id="categoriesList"></div>
+            </div>
+
+            <!-- All Terms Content -->
+            <div id="allContent" class="tab-content" style="display: none;">
+                <h3 style="margin-bottom: 20px;">📚 Bütün Terminlər <span id="allTermsCount">(150)</span></h3>
+                <div id="allTermsList"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <button class="floating-btn" id="randomButton" title="Təsadüfi termin">🎲</button>
+        <button class="floating-btn secondary" id="exportButton" title="Export et">📤</button>
+    </div>
+
+    <script>
+        // Genişləndirilmiş hüquqi terminlərin bazası
+        const terminler = {
+           // Məhkəmə terminləri (genişləndirilmiş)
+    "iddiaçı": { definition: "Məhkəmədə iddia qaldıran fiziki və ya hüquqi şəxs.", category: "məhkəmə", popular: true },
+    "cavabdeh": { definition: "Məhkəmədə iddianın ünvanlandığı, yəni kimə qarşı iddia qaldırıldığı şəxs.", category: "məhkəmə", popular: true },
+    "kassasiya": { definition: "Məhkəmə qərarlarından verilən şikayətə yuxarı instansiya məhkəməsində baxılması proseduru.", category: "məhkəmə", popular: true },
+    "apellyasiya": { definition: "Birinci instansiya məhkəməsinin qərarından verilən şikayətin ikinci instansiyada baxılması.", category: "məhkəmə", popular: true },
+    "məhkəmə": { definition: "Mühakimə edərək ədaləti tətbiq edən dövlət orqanı.", category: "məhkəmə", popular: true },
+    "hakim": { definition: "Məhkəmədə iş üzrə qərar verən səlahiyyətli şəxs.", category: "məhkəmə", popular: true },
+    "hökmü": { definition: "Məhkəmənin iş üzrə verdiği yekun qərarı.", category: "məhkəmə", popular: false },
+    "qərər": { definition: "Məhkəmənin prosessual məsələlər üzrə verdiyi qərarı.", category: "məhkəmə", popular: false },
+    "apellyant": { definition: "Apellyasiya şikayəti verən şəxs.", category: "məhkəmə", popular: false },
+    "kassator": { definition: "Kassasiya şikayəti verən şəxs.", category: "məhkəmə", popular: false },
+    "arbitraj": { definition: "Mübahisələrin məhkəmədən kənar həlli.", category: "məhkəmə", popular: false },
+    "mediasiya": { definition: "Tərəflər arasında vasitəçilik yolu ilə mübahisənin həlli.", category: "məhkəmə", popular: false },
+    "jurisdiksiya": { definition: "Məhkəmənin səlahiyyət dairəsi.", category: "məhkəmə", popular: false },
+    "precedent": { definition: "Əvvəlki məhkəmə qərarlarına əsaslanan hüquqi norma.", category: "məhkəmə", popular: false },
+    "məhkəmə iclası": { definition: "Məhkəmədə işin açıq baxılması prosesi.", category: "məhkəmə", popular: true },
+    "iclasın təxiri": { definition: "Məhkəmə iclasının başqa tarixə keçirilməsi.", category: "məhkəmə", popular: false },
+    "qiyabi baxılma": { definition: "Tərəfin iştirakı olmadan məhkəmə prosesi.", category: "məhkəmə", popular: false },
+    "məhkəmə xərci": { definition: "Məhkəmə prosesi ilə bağlı ödənilən rüsumlar.", category: "məhkəmə", popular: true },
+    "dövlət rüsumu": { definition: "Məhkəməyə müraciət zamanı ödənilən məcburi ödəniş.", category: "məhkəmə", popular: true },
+    "təmin tədbirləri": { definition: "İddianın təminatı üçün tətbiq edilən tədbirlər.", category: "məhkəmə", popular: false },
+    "əks iddia": { definition: "Cavabdehin iddiaçıya qarşı qaldırdığı iddia.", category: "məhkəmə", popular: false },
+    "şikayət": { definition: "Məhkəmə qərarına qarşı verilən etiraz.", category: "məhkəmə", popular: true },
+    "protesta": { definition: "Prokurorluğun məhkəmə qərarına qarşı etdiyi etiraz.", category: "məhkəmə", popular: false },
+    "məhkəmə ekspertizası": { definition: "Məhkəmənin təyin etdiyi ixtisas araşdırması.", category: "məhkəmə", popular: false },
+    "qərar qüvvəyə minmə": { definition: "Məhkəmə qərarının hüquqi qüvvə kəsb etməsi.", category: "məhkəmə", popular: false },
+
+    // Hüquqi əsaslar (genişləndirilmiş)
+    "hüquq": { definition: "Cəmiyyətdə insanların davranışını tənzimləyən və dövlət tərəfindən müəyyən edilən normalar sistemi.", category: "konstitusiya", popular: true },
+    "qanun": { definition: "Dövlət tərəfindən qəbul edilmiş və icra olunması məcburi olan hüquqi norma.", category: "konstitusiya", popular: true },
+    "konstitusiya": { definition: "Dövlətin əsas qanunu.", category: "konstitusiya", popular: true },
+    "prezident": { definition: "Azərbaycan Respublikasının dövlət başçısıdır.", category: "konstitusiya", popular: true },
+    "parlament": { definition: "Ölkənin qanunvericilik orqanı.", category: "konstitusiya", popular: false },
+    "nazirlik": { definition: "İcra hakimiyyətinin sahəvi orqanı.", category: "konstitusiya", popular: false },
+    "immunitet": { definition: "Müəyyən şəxslərin hüquqi toxunulmazlığı.", category: "konstitusiya", popular: false },
+    "referendum": { definition: "Xalqın birbaşa səsverməsi.", category: "konstitusiya", popular: false },
+    "seçki": { definition: "Hakimiyyət orqanlarının formalaşdırılması prosesi.", category: "konstitusiya", popular: false },
+    "konstitusiya məhkəməsi": { definition: "Konstitusiyaya uyğunluğa nəzarət edən yüksək məhkəmə.", category: "konstitusiya", popular: false },
+    "hüquq norması": { definition: "Davranış qaydalarını müəyyən edən qayda.", category: "konstitusiya", popular: false },
+    "qanunvericilik": { definition: "Qanunların hazırlanması və qəbul edilməsi prosesi.", category: "konstitusiya", popular: false },
+    "fərman": { definition: "Prezidentin qəbul etdiyi normativ akt.", category: "konstitusiya", popular: false },
+    "qərar": { definition: "İcra orqanının qəbul etdiyi normativ akt.", category: "konstitusiya", popular: false },
+    "əmr": { definition: "Rəhbər şəxsin qəbul etdiyi inzibati akt.", category: "konstitusiya", popular: false },
+    "təlimat": { definition: "İcranı tənzimləyən metodiki sənəd.", category: "konstitusiya", popular: false },
+    "büdcə": { definition: "Dövlətin gəlir və xərclərinin planı.", category: "vergi", popular: true },
+    "dövlət büdcəsi": { definition: "Ölkənin maliyyə planı və resurslarının bölgüsü.", category: "vergi", popular: true },
+    "federal hüquq": { definition: "Federasiya səviyyəsində qəbul edilən hüquq normaları.", category: "konstitusiya", popular: false },
+    "regional hüquq": { definition: "Bölgə səviyyəsində qəbul edilən hüquq normaları.", category: "konstitusiya", popular: false },
+
+    // Vəkil və hüquqi xidmətlər (genişləndirilmiş)
+    "vəkil": { definition: "Hüquqi xidmət göstərən və müdafiə edən hüquq mütəxəssisi.", category: "məhkəmə", popular: true },
+    "notarius": { definition: "Hüquqi əhəmiyyətli faktları və sənədləri təsdiqləyən vəzifəli şəxs.", category: "notariat", popular: true },
+    "müdafiəçi": { definition: "Təqsirləndirilənin hüquqi mənafelərini qoruyan vəkil.", category: "cinayət", popular: false },
+    "vəkil palatası": { definition: "Vəkillərin peşə birliyini təşkil edən orqan.", category: "məhkəmə", popular: false },
+    "hüquqi məsləhət": { definition: "Hüquqi məsələlər üzrə verilən tövsiyə.", category: "məhkəmə", popular: true },
+    "vəkalətnamə": { definition: "Başqa şəxsin adından hərəkət etmə səlahiyyəti verən sənəd.", category: "notariat", popular: true },
+    "notariat xidməti": { definition: "Sənədlərin təsdiqi və hüquqi faktların qeydiyyatı.", category: "notariat", popular: true },
+    "tərcümə təsdiqi": { definition: "Tərcümə edilmiş sənədlərin notarial təsdiqi.", category: "notariat", popular: false },
+    "imza təsdiqi": { definition: "Sənəddəki imzanın həqiqiliyinin notarial təsdiqi.", category: "notariat", popular: true },
+    "sənəd surətinin təsdiqi": { definition: "Orijinal sənədin surətinin notarial təsdiqi.", category: "notariat", popular: true },
+    "dövlət hüquqi bürosu": { definition: "Pulsuz hüquqi yardım göstərən dövlət orqanı.", category: "məhkəmə", popular: false },
+    "hüquqi yardım": { definition: "Hüquqi məsələlər üzrə göstərilən xidmət.", category: "məhkəmə", popular: true },
+    "məhkəmədə təmsilçilik": { definition: "Müştərinin məhkəmədə hüquqlarının müdafiəsi.", category: "məhkəmə", popular: false },
+    "hüquqi ekspertiza": { definition: "Sənəd və ya faktların hüquqi təhlili.", category: "məhkəmə", popular: false },
+    "arbitraj idarəçiliyi": { definition: "Arbitraj prosesinin idarə edilməsi.", category: "məhkəmə", popular: false },
+
+    // Prokuratura və istintaq (genişləndirilmiş)
+    "prokuratura": { definition: "İctimai ittihamı dəstəkləyən və qanunçuluğa nəzarət edən dövlət orqanı.", category: "cinayət", popular: true },
+    "prokuror": { definition: "Prokuraturanın rəsmisi, ictimai ittihama dəstək verən şəxs.", category: "cinayət", popular: true },
+    "müstəntiq": { definition: "Cinayət işləri üzrə istintaq aparan vəzifəli şəxs.", category: "cinayət", popular: false },
+    "təhqiqat": { definition: "Cinayət işi üzrə faktların araşdırılması prosesi.", category: "cinayət", popular: false },
+    "istintaq": { definition: "Cinayət işi üzrə aparılan rəsmi araşdırma.", category: "cinayət", popular: false },
+    "iddianamə": { definition: "Prokurorluğun məhkəməyə göndərdiyi ittham sənədi.", category: "cinayət", popular: false },
+    "baş prokuror": { definition: "Prokuratura sisteminin rəhbəri.", category: "cinayət", popular: false },
+    "istintaq hakimi": { definition: "İstintaq mərhələsində qərar verən hakim.", category: "cinayət", popular: false },
+    "istintaq hərəkətləri": { definition: "İstintaq zamanı aparılan prosessual əməliyyatlar.", category: "cinayət", popular: false },
+    "axtarış": { definition: "Dəlil əldə etmək məqsədilə aparılan istintaq hərəkəti.", category: "cinayət", popular: false },
+    "müayinə": { definition: "Hadisə yerinin və ya obyektin araşdırılması.", category: "cinayət", popular: false },
+    "sorğu": { definition: "Şəxslərdən məlumat almaq üçün aparılan istintaq hərəkəti.", category: "cinayət", popular: false },
+    "tutma": { definition: "Şübhəli şəxsin azadlığının məhdudlaşdırılması.", category: "cinayət", popular: false },
+    "həbs qərarı": { definition: "Şəxsin həbsə alınması haqqında məhkəmə qərarı.", category: "cinayət", popular: false },
+    "istintaq materialları": { definition: "İstintaq zamanı toplanmış sənəd və dəlillər.", category: "cinayət", popular: false },
+    "cinayət işi": { definition: "Cinayət faktı ilə bağlı aparılan istintaq materialları.", category: "cinayət", popular: false },
+    "istintaqın dayandırılması": { definition: "İstintaq prosesinin müvəqqəti olaraq saxlanılması.", category: "cinayət", popular: false },
+    "istintaqın bağlanması": { definition: "İstintaq prosesinin yekun olaraq bitməsi.", category: "cinayət", popular: false },
+
+    // Cinayət hüququ (genişləndirilmiş)
+    "təqsirləndirilən": { definition: "Cinayət törətməkdə şübhəli bilinən şəxs.", category: "cinayət", popular: false },
+    "zərərçəkmiş": { definition: "Cinayətdən zərər görən fiziki və ya hüquqi şəxs.", category: "cinayət", popular: false },
+    "şahid": { definition: "Hadisəni görən və məhkəmədə ifadə verən şəxs.", category: "cinayət", popular: false },
+    "ekspert": { definition: "İxtisas bilikləri əsasında rəy verən mütəxəssis.", category: "cinayət", popular: false },
+    "iştirakçı": { definition: "Cinayət işində müxtəlif statuslarda iştirak edən şəxs.", category: "cinayət", popular: false },
+    "məhbus": { definition: "Azadlıqdan məhrum edilən şəxs.", category: "cinayət", popular: false },
+    "həbs": { definition: "Şəxsin azadlığını məhdudlaşdıran tədbir.", category: "cinayət", popular: false },
+    "cinayətkar": { definition: "Cinayət törədən şəxs.", category: "cinayət", popular: true },
+    "şübhəli": { definition: "Cinayət törətməkdə şübhəli bilinən şəxs.", category: "cinayət", popular: false },
+    "ittiham": { definition: "Şəxsə cinayət törətməkdə günahlandırma.", category: "cinayət", popular: false },
+    "cəza": { definition: "Cinayətə görə təyin edilən məcburi tədbir.", category: "cinayət", popular: true },
+    "həbs cəzası": { definition: "Azadlıqdan məhrum etmə cəzası.", category: "cinayət", popular: false },
+    "cərimə": { definition: "Pul ödəməsi formasında təyin edilən cəza.", category: "cinayət", popular: true },
+    "şərti cəza": { definition: "İcrası şərtlə təxirə salınan cəza.", category: "cinayət", popular: false },
+    "şərti azadlıq": { definition: "Cəzanın qalan hissəsindən şərtli azad etmə.", category: "cinayət", popular: false },
+    "amnistiya": { definition: "Müəyyən kateqoriyalardan olan şəxslərin əfv edilməsi.", category: "icra", popular: false },
+    "əfv": { definition: "Prezident tərəfindən fərdi olaraq verilən bağışlama.", category: "icra", popular: false },
+    "reabilitasiya": { definition: "Haqsız ittiham edilən şəxsin bərpa edilməsi.", category: "cinayət", popular: false },
+    "cinayət məcəlləsi": { definition: "Cinayətlər və cəzaları müəyyən edən qanun.", category: "cinayət", popular: false },
+    "cinayət prosesi": { definition: "Cinayət işinin araşdırılması və həll edilməsi qaydası.", category: "cinayət", popular: false },
+    "təqsirləndirici höküm": { definition: "Şəxsin təqsirli olduğunu müəyyən edən məhkəmə qərarı.", category: "cinayət", popular: false },
+    "bəraət verici höküm": { definition: "Şəxsin təqsirsiz olduğunu müəyyən edən məhkəmə qərarı.", category: "cinayət", popular: false },
+    "müzakirə otağı": { definition: "Məhkəmə qərarının çıxarıldığı qapalı otaq.", category: "cinayət", popular: false },
+    "mühakimə": { definition: "Məhkəmədə işin hərtərəfli baxılması prosesi.", category: "cinayət", popular: false },
+
+    // İcra və məsuliyyət (genişləndirilmiş)
+    "icra": { definition: "Məhkəmə qərarlarının praktiki olaraq yerinə yetirilməsi prosesi.", category: "icra", popular: true },
+    "məsuliyyət": { definition: "Hüquqi öhdəliklərin pozulması halında yaranan cavabdehlik.", category: "icra", popular: true },
+    "sanksiya": { definition: "Hüquq pozuntusuna görə tətbiq edilən cəza tədbirləri.", category: "icra", popular: false },
+    "icra məmuru": { definition: "Məhkəmə qərarlarının icrasını həyata keçirən rəsmi şəxs.", category: "icra", popular: false },
+    "icra vərəqəsi": { definition: "Məhkəmə qərarının icra edilməsi üçün verilən sənəd.", category: "icra", popular: false },
+    "icra istehsalı": { definition: "Məhkəmə qərarının məcburi icrası prosesi.", category: "icra", popular: false },
+    "debitor": { definition: "Borclu, öhdəliklərini yerinə yetirməli olan şəxs.", category: "icra", popular: false },
+    "kreditor": { definition: "Alacaqlı, öhdəliklərin yerinə yetirilməsini tələb edən şəxs.", category: "icra", popular: false },
+    "əmlakın həczi": { definition: "Borcun ödənilməsi üçün əmlakın tutulması.", category: "icra", popular: false },
+    "hərrac": { definition: "Həcz edilmiş əmlakın açıq satışı.", category: "icra", popular: false },
+    "icra rüsumu": { definition: "İcra xidməti üçün ödənilən rüsum.", category: "icra", popular: false },
+    "icranın təxiri": { definition: "İcra əməliyyatlarının müvəqqəti dayandırılması.", category: "icra", popular: false },
+    "icranın dayandırılması": { definition: "İcra əməliyyatlarının bitmədən saxlanılması.", category: "icra", popular: false },
+    "icranın bərpası": { definition: "Dayandırılmış icra əməliyyatlarının yenidən başladılması.", category: "icra", popular: false },
+    "məcburi icra": { definition: "Borclu tərəfindən könüllü olaraq icra edilməyən öhdəliklərin məcburi həyata keçirilməsi.", category: "icra", popular: false },
+
+    // Müqavilə hüququ (genişləndirilmiş)
+    "müqavilə": { definition: "İki və ya daha çox tərəf arasında bağlanan hüquqi saziş.", category: "müqavilə", popular: true },
+    "kəfil": { definition: "Borclu əvəzinə məsuliyyət götürən şəxs.", category: "müqavilə", popular: false },
+    "girov": { definition: "Borc öhdəliyinin təminatı kimi göstərilən əmlak.", category: "müqavilə", popular: false },
+    "müqavilə tərəfləri": { definition: "Müqavilə bağlayan şəxslər.", category: "müqavilə", popular: true },
+    "müqavilə şərtləri": { definition: "Müqavilədə nəzərdə tutulan qaydalar.", category: "müqavilə", popular: true },
+    "müqavilənin pozulması": { definition: "Müqavilə öhdəliklərinin yerinə yetirilməməsi.", category: "müqavilə", popular: false },
+    "müqavilənin ləğvi": { definition: "Müqavilənin hüquqi qüvvəsinin aradan qaldırılması.", category: "müqavilə", popular: false },
+    "müqavilə üzrə zərər": { definition: "Müqavilə pozuntusu nəticəsində yaranan ziyan.", category: "müqavilə", popular: false },
+    "cərimə": { definition: "Müqavilə pozuntusuna görə ödənilən pul məbləği.", category: "müqavilə", popular: true },
+    "alış-satış müqaviləsi": { definition: "Malın mülkiyyət hüququnun keçməsi haqqında saziş.", category: "müqavilə", popular: true },
+    "icarə müqaviləsi": { definition: "Əmlakın müvəqqəti istifadəsinə verilməsi haqqında saziş.", category: "müqavilə", popular: true },
+    "iş müqaviləsi": { definition: "İşin görülməsi üçün bağlanan saziş.", category: "müqavilə", popular: true },
+    "xidmət müqaviləsi": { definition: "Xidmətin göstərilməsi üçün bağlanan saziş.", category: "müqavilə", popular: true },
+    "lizinq müqaviləsi": { definition: "Uzunmüddətli icarə forması.", category: "müqavilə", popular: false },
+    "komissiya müqaviləsi": { definition: "Başqa şəxsin hesabına əməliyyat aparma saziş.", category: "müqavilə", popular: false },
+    "daşıma müqaviləsi": { definition: "Yük və ya sərnişinlərin nəql edilməsi haqqında saziş.", category: "müqavilə", popular: false },
+    "sığorta müqaviləsi": { definition: "Risklərin sığorta edilməsi haqqında saziş.", category: "sığorta", popular: true },
+    "müqavilənin icra müddəti": { definition: "Müqavilə öhdəliklərinin yerinə yetirilməli olduğu vaxt.", category: "müqavilə", popular: false },
+    "müqavilənin dəyişdirilməsi": { definition: "Müqavilə şərtlərinin tərəflərin razılığı ilə yenilənməsi.", category: "müqavilə", popular: false },
+    "razılaşma": { definition: "Tərəflərin qarşılıqlı həmrəyliyə gəlməsi.", category: "müqavilə", popular: true },
+
+    // Mülkiyyət hüququ (genişləndirilmiş)
+    "mülkiyyət": { definition: "Əşyaya sahib olma, istifadə etmə və sərəncam vermə hüququ.", category: "mülkiyyət", popular: true },
+    "miras": { definition: "Ölən şəxsin mal-mülkünün varislərə keçməsi.", category: "mülkiyyət", popular: true },
+    "daşınmaz əmlak": { definition: "Yerində sabit olan əmlak (torpaq, bina və s.).", category: "mülkiyyət", popular: true },
+    "daşınan əmlak": { definition: "Yerini dəyişə bilən əmlak (avtomobil, avadanlıq və s.).", category: "mülkiyyət", popular: true },
+    "mülkiyyət hüququ": { definition: "Əşyaya tam hüquqi sahiblik.", category: "mülkiyyət", popular: true },
+    "sahib": { definition: "Əmlaka mülkiyyət hüququ olan şəxs.", category: "mülkiyyət", popular: true },
+    "istifadə hüququ": { definition: "Başqasının əmlakını istifadə etmə hüququ.", category: "mülkiyyət", popular: false },
+    "servitut": { definition: "Başqasının əmlakından məhdud istifadə hüququ.", category: "mülkiyyət", popular: false },
+    "qeydiyyat": { definition: "Mülkiyyət hüququnun dövlət orqanlarında təsbit edilməsi.", category: "mülkiyyət", popular: true },
+    "əmlak sənədi": { definition: "Mülkiyyət hüququnu təsdiq edən rəsmi sənəd.", category: "mülkiyyət", popular: true },
+    "varis": { definition: "Miras hüququna malik olan şəxs.", category: "mülkiyyət", popular: true },
+    "vəsiyyət": { definition: "Şəxsin ölümündən sonra əmlakının paylanması haqqında sərəncamı.", category: "mülkiyyət", popular: true },
+    "qanuni varis": { definition: "Qanuna görə miras hüququna malik olan şəxs.", category: "mülkiyyət", popular: false },
+    "vəsiyyət üzrə varis": { definition: "Vəsiyyətnamədə göstərilən miras alan şəxs.", category: "mülkiyyət", popular: false },
+    "miras hissəsi": { definition: "Hər varsin mirasdakı payı.", category: "mülkiyyət", popular: false },
+    "mirastan imtina": { definition: "Varislşərin miras hüququndan əl çəkməsi.", category: "mülkiyyət", popular: false },
+    "mirasin qəbulu": { definition: "Varisin miras hüququnu rəsmi qəbul etməsi.", category: "mülkiyyət", popular: false },
+    "əmlakın müsadirəsi": { definition: "Dövlət tərəfindən əmlakın məcburi alınması.", category: "mülkiyyət", popular: false },
+    "torpaq sahəsi": { definition: "Müəyyən edilmiş sərhədlərdə torpaq parçası.", category: "mülkiyyət", popular: true },
+    "tikinti icazəsi": { definition: "Tikinti işlərinin aparılması üçün rəsmi icazə.", category: "mülkiyyət", popular: true },
+            "iddiaçı": { definition: "Məhkəmədə iddia qaldıran fiziki və ya hüquqi şəxs.", category: "məhkəmə", popular: true },
+            "cavabdeh": { definition: "Məhkəmədə iddianın ünvanlandığı, yəni kimə qarşı iddia qaldırıldığı şəxs.", category: "məhkəmə", popular: true },
+            "kassasiya": { definition: "Məhkəmə qərarlarından verilən şikayətə yuxarı instansiya məhkəməsində baxılması proseduru.", category: "məhkəmə", popular: true },
+            "apellyasiya": { definition: "Birinci instansiya məhkəməsinin qərarından verilən şikayətin ikinci instansiyada baxılması.", category: "məhkəmə", popular: true },
+            "məhkəmə": { definition: "Mühakimə edərək ədaləti tətbiq edən dövlət orqanı.", category: "məhkəmə", popular: true },
+            "hakim": { definition: "Məhkəmədə iş üzrə qərar verən səlahiyyətli şəxs.", category: "məhkəmə", popular: true },
+            "hökmü": { definition: "Məhkəmənin iş üzrə verdiği yekun qərarı.", category: "məhkəmə", popular: false },
+            "qərər": { definition: "Məhkəmənin prosessual məsələlər üzrə verdiyi qərarı.", category: "məhkəmə", popular: false },
+            "apellyant": { definition: "Apellyasiya şikayəti verən şəxs.", category: "məhkəmə", popular: false },
+            "kassator": { definition: "Kassasiya şikayəti verən şəxs.", category: "məhkəmə", popular: false },
+
+            // Hüquqi əsaslar
+            "hüquq": { definition: "Cəmiyyətdə insanların davranışını tənzimləyən və dövlət tərəfindən müəyyən edilən normalar sistemi.", category: "konstitusiya", popular: true },
+            "qanun": { definition: "Dövlət tərəfindən qəbul edilmiş və icra olunması məcburi olan hüquqi norma.", category: "konstitusiya", popular: true },
+            "konstitusiya": { definition: "Dövlətin əsas qanunu.", category: "konstitusiya", popular: true },
+            "prezident": { definition: "Azərbaycan Respublikasının dövlət başçısıdır.", category: "konstitusiya", popular: true },
+
+            // Vəkil və hüquqi xidmətlər
+            "vəkil": { definition: "Hüquqi xidmət göstərən və müdafiə edən hüquq mütəxəssisi.", category: "məhkəmə", popular: true },
+            "notarius": { definition: "Hüquqi əhəmiyyətli faktları və sənədləri təsdiqləyən vəzifəli şəxs.", category: "notariat", popular: true },
+            "müdafiəçi": { definition: "Təqsirləndirilənin hüquqi mənafelərini qoruyan vəkil.", category: "cinayət", popular: false },
+
+            // Prokuratura və istintaq
+            "prokuratura": { definition: "İctimai ittihamı dəstəkləyən və qanunçuluğa nəzarət edən dövlət orqanı.", category: "cinayət", popular: true },
+            "prokuror": { definition: "Prokuraturanın rəsmisi, ictimai ittihama dəstək verən şəxs.", category: "cinayət", popular: true },
+            "müstəntiq": { definition: "Cinayət işləri üzrə istintaq aparan vəzifəli şəxs.", category: "cinayət", popular: false },
+            "təhqiqat": { definition: "Cinayət işi üzrə faktların araşdırılması prosesi.", category: "cinayət", popular: false },
+            "istintaq": { definition: "Cinayət işi üzrə aparılan rəsmi araşdırma.", category: "cinayət", popular: false },
+            "iddianamə": { definition: "Prokurorluğun məhkəməyə göndərdiyi ittham sənədi.", category: "cinayət", popular: false },
+
+            // Cinayət hüququ
+            "təqsirləndirilən": { definition: "Cinayət törətməkdə şübhəli bilinən şəxs.", category: "cinayət", popular: false },
+            "zərərçəkmiş": { definition: "Cinayətdən zərər görən fiziki və ya hüquqi şəxs.", category: "cinayət", popular: false },
+            "şahid": { definition: "Hadisəni görən və məhkəmədə ifadə verən şəxs.", category: "cinayət", popular: false },
+            "ekspert": { definition: "İxtisas bilikləri əsasında rəy verən mütəxəssis.", category: "cinayət", popular: false },
+            "iştirakçı": { definition: "Cinayət işində müxtəlif statuslarda iştirak edən şəxs.", category: "cinayət", popular: false },
+            "məhbus": { definition: "Azadlıqdan məhrum edilən şəxs.", category: "cinayət", popular: false },
+            "həbs": { definition: "Şəxsin azadlığını məhdudlaşdıran tədbir.", category: "cinayət", popular: false },
+
+            // İcra və məsuliyyət
+            "icra": { definition: "Məhkəmə qərarlarının praktiki olaraq yerinə yetirilməsi prosesi.", category: "icra", popular: true },
+            "məsuliyyət": { definition: "Hüquqi öhdəliklərin pozulması halında yaranan cavabdehlik.", category: "icra", popular: true },
+            "sanksiya": { definition: "Hüquq pozuntusuna görə tətbiq edilən cəza tədbirləri.", category: "icra", popular: false },
+            "amnistiya": { definition: "Müəyyən kateqoriyalardan olan şəxslərin əfv edilməsi.", category: "icra", popular: false },
+            "əfv": { definition: "Prezident tərəfindən fərdi olaraq verilən bağışlama.", category: "icra", popular: false },
+
+            // Müqavilə hüququ
+            "müqavilə": { definition: "İki və ya daha çox tərəf arasında bağlanan hüquqi saziş.", category: "müqavilə", popular: true },
+            "kəfil": { definition: "Borclu əvəzinə məsuliyyət götürən şəxs.", category: "müqavilə", popular: false },
+            "girov": { definition: "Borc öhdəliyinin təminatı kimi göstərilən əmlak.", category: "müqavilə", popular: false },
+
+            // Mülkiyyət hüququ
+            "mülkiyyət": { definition: "Əşyaya sahib olma, istifadə etmə və sərəncam vermə hüququ.", category: "mülkiyyət", popular: true },
+            "miras": { definition: "Ölən şəxsin mal-mülkünün varislərə keçməsi.", category: "mülkiyyət", popular: true },
+
+            // Sığorta
+            "sığorta": { definition: "Sığorta hadisəsi baş verəndə ödəniş öhdəliyi.", category: "sığorta", popular: true },
+            "sığorta ödənişi": { definition: "Sığorta hadisəsi baş verəndə alınan kompensasiya.", category: "sığorta", popular: false },
+
+            // Patent və əqli mülkiyyət
+            "lisenziya": { definition: "Müəyyən fəaliyyət növü üçün verilən icazə.", category: "patent", popular: false },
+            "patent": { definition: "İxtiraya verilən müəllif hüququ.", category: "patent", popular: false },
+            "ticarət nişanı": { definition: "Malları fərqləndirmək üçün istifadə olunan işarə.", category: "patent", popular: false },
+
+            // Əmək hüququ
+            "əmək münasibətləri": { definition: "İşəgötürən və işçi arasındakı hüquqi əlaqələr.", category: "əmək", popular: true },
+            "əmək müqaviləsi": { definition: "İş yerində çalışma şərtlərini müəyyən edən sənəd.", category: "əmək", popular: true },
+            "işdən çıxarılma": { definition: "Əmək münasibətlərinin işəgötürən tərəfindən dayandırılması.", category: "əmək", popular: false },
+            "əmək haqları": { definition: "İşçinin əməyinə görə aldığı pul ödənişi.", category: "əmək", popular: true },
+
+            // Sosial müdafiə
+            "sosial müavinət": { definition: "Dövlət tərəfindən verilən sosial dəstək.", category: "əmək", popular: false },
+            "pensiya": { definition: "Yaş və ya əmək qabiliyyəti itirildikdə verilən aylıq ödəniş.", category: "əmək", popular: true },
+
+            // Bank və maliyyə
+            "bank": { definition: "Pul və kredit əməliyyatları aparan maliyyə təşkilatı.", category: "bank", popular: true },
+            "kredit": { definition: "Müəyyən müddətə və faizlə verilən pul vəsaitləri.", category: "bank", popular: true },
+            "depozit": { definition: "Bankda saxlanılan əmanət.", category: "bank", popular: false },
+            "ipoteka": { definition: "Daşınmaz əmlakın girovu ilə verilən kredit.", category: "bank", popular: true },
+            "bank çeki": { definition: "Bank tərəfindən verilən ödəniş sənədi.", category: "bank", popular: false },
+
+            // Vergi hüququ
+            "vergi": { definition: "Dövlət büdcəsinə ödənilən məcburi yığım.", category: "vergi", popular: true },
+            "gömrük rüsumu": { definition: "Malların gömrük sərhədindən keçərkən ödənilən rüsum.", category: "vergi", popular: false },
+            "vergi borcunun silinməsi": { definition: "Vergi borclarının dövlət tərəfindən bağışlanması.", category: "vergi", popular: false },
+            "vergi sistemi": { definition: "Ölkədə tətbiq edilən vergilərin məcmusu.", category: "vergi", popular: false },
+
+            // Əlavə terminlər
+            "arbitraj": { definition: "Mübahisələrin məhkəmədən kənar həlli.", category: "məhkəmə", popular: false },
+            "mediasiya": { definition: "Tərəflər arasında vasitəçilik yolu ilə mübahisənin həlli.", category: "məhkəmə", popular: false },
+            "jurisdiksiya": { definition: "Məhkəmənin səlahiyyət dairəsi.", category: "məhkəmə", popular: false },
+            "precedent": { definition: "Əvvəlki məhkəmə qərarlarına əsaslanan hüquqi norma.", category: "məhkəmə", popular: false },
+            "immunitet": { definition: "Müəyyən şəxslərin hüquqi toxunulmazlığı.", category: "konstitusiya", popular: false },
+            "referendum": { definition: "Xalqın birbaşa səsverməsi.", category: "konstitusiya", popular: false },
+            "seçki": { definition: "Hakimiyyət orqanlarının formalaşdırılması prosesi.", category: "konstitusiya", popular: false },
+            "parlament": { definition: "Ölkənin qanunvericilik orqanı.", category: "konstitusiya", popular: false },
+            "nazirlik": { definition: "İcra hakimiyyətinin sahəvi orqanı.", category: "konstitusiya", popular: false },
+            "büdcə": { definition: "Dövlətin gəlir və xərclərinin planı.", category: "vergi", popular: true }
+        };
+
+        // Kateqoriyalar
+        const kateqoriyalar = {
+            "məhkəmə": { name: "Məhkəmə Hüququ", icon: "⚖️", color: "#667eea" },
+            "müqavilə": { name: "Müqavilə Hüququ", icon: "📄", color: "#764ba2" },
+            "mülkiyyət": { name: "Mülkiyyət Hüququ", icon: "🏠", color: "#4CAF50" },
+            "cinayət": { name: "Cinayət Hüququ", icon: "🔒", color: "#f44336" },
+            "əmək": { name: "Əmək Hüququ", icon: "👷", color: "#ff9800" },
+            "vergi": { name: "Vergi Hüququ", icon: "💰", color: "#9c27b0" },
+            "bank": { name: "Bank Hüququ", icon: "🏦", color: "#2196f3" },
+            "sığorta": { name: "Sığorta Hüququ", icon: "🛡️", color: "#00bcd4" },
+            "patent": { name: "Əqli Mülkiyyət", icon: "💡", color: "#ffeb3b" },
+            "notariat": { name: "Notariat", icon: "📋", color: "#795548" },
+            "icra": { name: "İcra Hüququ", icon: "⚡", color: "#607d8b" },
+            "konstitusiya": { name: "Konstitusiya Hüququ", icon: "📜", color: "#e91e63" }
+        };
+
+        // App state
+        let searchHistory = [];
+        let favorites = [];
+        let searchCount = 0;
+        let currentFilter = { category: '', sort: 'alphabetical' };
+
+        // Elements
+        const axtarishInput = document.getElementById('axtarishInput');
+        const axtarButton = document.getElementById('axtarButton');
+        const clearButton = document.getElementById('clearButton');
+        const advancedToggle = document.getElementById('advancedToggle');
+        const advancedSearch = document.getElementById('advancedSearch');
+        const neticeDiv = document.getElementById('neticeDiv');
+        const tabs = document.querySelectorAll('.tab');
+        const suggestions = document.getElementById('suggestions');
+        const randomButton = document.getElementById('randomButton');
+        const exportButton = document.getElementById('exportButton');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const searchText = document.getElementById('searchText');
+
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            loadData();
+            updateStats();
+            generateSuggestions();
+            setupEventListeners();
+            console.log('🎉 Hüquqi Lüğət Professional Versiyası Hazırdır!');
+        });
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Search functionality
+            axtarButton.addEventListener('click', terminiTap);
+            clearButton.addEventListener('click', clearSearch);
+            advancedToggle.addEventListener('click', toggleAdvancedSearch);
+
+            // Input events
+            axtarishInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') terminiTap();
+            });
+
+            axtarishInput.addEventListener('input', handleInputChange);
+
+            // Tab navigation
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    switchTab(this.dataset.tab);
+                });
+            });
+
+            // Floating buttons
+            randomButton.addEventListener('click', getRandomTerm);
+            exportButton.addEventListener('click', exportFavorites);
+
+            // PWA install prompt
+            window.addEventListener('beforeinstallprompt', handleInstallPrompt);
+        }
+
+        // Data management
+        function loadData() {
+            try {
+                searchHistory = JSON.parse(localStorage.getItem('hukuki_lugat_history') || '[]');
+                favorites = JSON.parse(localStorage.getItem('hukuki_lugat_favorites') || '[]');
+                searchCount = parseInt(localStorage.getItem('hukuki_lugat_search_count') || '0');
+            } catch(e) {
+                console.warn('LocalStorage məlumatları yüklənə bilmədi:', e);
+                resetData();
+            }
+        }
+
+        function saveData() {
+            try {
+                localStorage.setItem('hukuki_lugat_history', JSON.stringify(searchHistory));
+                localStorage.setItem('hukuki_lugat_favorites', JSON.stringify(favorites));
+                localStorage.setItem('hukuki_lugat_search_count', searchCount.toString());
+            } catch(e) {
+                console.warn('LocalStorage məlumatları saxlanıla bilmədi:', e);
+            }
+        }
+
+        function resetData() {
+            searchHistory = [];
+            favorites = [];
+            searchCount = 0;
+            saveData();
+        }
+
+        // Search functionality
+        function terminiTap() {
+            const axtarilanSoz = axtarishInput.value.toLowerCase().trim();
+            
+            if (axtarilanSoz === '') {
+                showResult('❌ Zəhmət olmasa bir termin daxil edin.', 'error');
+                return;
+            }
+
+            showLoading(true);
+            
+            setTimeout(() => {
+                searchCount++;
+                addToHistory(axtarilanSoz);
+                updateStats();
+                
+                const foundTerm = findTerm(axtarilanSoz);
+                
+                if (foundTerm) {
+                    showTermResult(foundTerm.key, foundTerm.data);
+                } else {
+                    showNotFoundResult(axtarilanSoz);
+                }
+                
+                showLoading(false);
+                saveData();
+            }, 500);
+        }
+
+        function findTerm(searchTerm) {
+            // Dəqiq uyğunluq
+            if (terminler[searchTerm]) {
+                return { key: searchTerm, data: terminler[searchTerm] };
+            }
+            
+            // Qismən uyğunluq
+            for (let key in terminler) {
+                if (key.includes(searchTerm) || searchTerm.includes(key)) {
+                    return { key: key, data: terminler[key] };
+                }
+            }
+            
+            return null;
+        }
+
+        function showTermResult(term, data) {
+            const isFavorite = favorites.includes(term);
+            const category = kateqoriyalar[data.category] || { name: 'Ümumi', icon: '📝', color: '#666' };
+            
+            showResult(`
+                <div class="term-header">
+                    <div>
+                        <div class="term-category" style="background: ${category.color}">
+                            ${category.icon} ${category.name}
+                        </div>
+                        <h3 class="term-title">${term}</h3>
+                    </div>
+                    <div class="term-actions">
+                        <button class="btn btn-small ${isFavorite ? 'btn-primary' : 'btn-secondary'}" 
+                                onclick="toggleFavorite('${term}')">
+                            ${isFavorite ? '⭐ Favoridə' : '☆ Favori et'}
+                        </button>
+                        <button class="btn btn-small btn-secondary" onclick="shareTerm('${term}')">
+                            📤 Paylaş
+                        </button>
+                    </div>
+                </div>
+                <div class="term-definition">${data.definition}</div>
+                <div class="term-meta">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                        <div style="font-size: 14px; color: #666;">
+                            💡 <strong>Məsləhət:</strong> Bu termini favorilərə əlavə edib sonra yenidən baxın
+                        </div>
+                        <div style="font-size: 12px; color: #999;">
+                            🏷️ ${category.name} • 👁️ ${getTermViews(term)} baxış
+                        </div>
+                    </div>
+                </div>
+            `, 'success');
+            
+            incrementTermViews(term);
+        }
+
+        function showNotFoundResult(searchTerm) {
+            const similarTerms = getSimilarTerms(searchTerm);
+            
+            showResult(`
+                <div style="color: #c62828;">
+                    <div class="term-header">
+                        <h3>❌ "${searchTerm}" termini tapılmadı</h3>
+                    </div>
+                    <p style="margin: 15px 0;">Bəlkə bunlardan birini nəzərdə tuturdunuz?</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px;">
+                        ${similarTerms.map(term => 
+                            `<span class="suggestion-chip" onclick="searchTerm('${term}')">${term}</span>`
+                        ).join('')}
+                    </div>
+                    <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid #ffcdd2;">
+                        <button class="btn btn-secondary btn-small" onclick="suggestNewTerm('${searchTerm}')">
+                            💬 Bu terminin əlavə edilməsini təklif et
+                        </button>
+                    </div>
+                </div>
+            `, 'error');
+        }
+
+        function showResult(content, type = 'success') {
+            neticeDiv.innerHTML = content;
+            neticeDiv.className = `result ${type}`;
+            neticeDiv.style.display = 'block';
+            
+            // Smooth scroll to result
+            setTimeout(() => {
+                neticeDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 100);
+        }
+
+        function showLoading(show) {
+            if (show) {
+                loadingSpinner.style.display = 'block';
+                searchText.textContent = 'Axtarılır...';
+                axtarButton.disabled = true;
+            } else {
+                loadingSpinner.style.display = 'none';
+                searchText.textContent = '🔍 Axtar';
+                axtarButton.disabled = false;
+            }
+        }
+
+        function clearSearch() {
+            axtarishInput.value = '';
+            neticeDiv.style.display = 'none';
+            axtarishInput.focus();
+            generateSuggestions();
+        }
+
+        function searchTerm(term) {
+            axtarishInput.value = term;
+            terminiTap();
+        }
+
+        // Advanced search
+        function toggleAdvancedSearch() {
+            const isVisible = advancedSearch.style.display !== 'none';
+            advancedSearch.style.display = isVisible ? 'none' : 'block';
+            advancedToggle.textContent = isVisible ? '⚙️ Ətraflı' : '⚙️ Gizlə';
+        }
+
+        function applyFilters() {
+            const category = document.getElementById('categoryFilter').value;
+            const sort = document.getElementById('sortFilter').value;
+            
+            currentFilter = { category, sort };
+            
+            // Apply filters based on current tab
+            const activeTab = document.querySelector('.tab.active').dataset.tab;
+            if (activeTab === 'all') {
+                showAllTerms();
+            } else if (activeTab === 'categories') {
+                showCategories();
+            }
+        }
+
+        function resetFilters() {
+            document.getElementById('categoryFilter').value = '';
+            document.getElementById('sortFilter').value = 'alphabetical';
+            currentFilter = { category: '', sort: 'alphabetical' };
+            applyFilters();
+        }
+
+        // Input handling
+        function handleInputChange() {
+            const value = this.value.toLowerCase();
+            if (value.length > 1) {
+                const matches = Object.keys(terminler)
+                    .filter(term => term.startsWith(value))
+                    .slice(0, 6);
+                    
+                if (matches.length > 0) {
+                    suggestions.innerHTML = matches.map(term => 
+                        `<span class="suggestion-chip" onclick="searchTerm('${term}')">${term}</span>`
+                    ).join('');
+                } else {
+                    generateSuggestions();
+                }
+            } else {
+                generateSuggestions();
+            }
+        }
+
+        // Similar terms
+        function getSimilarTerms(searchTerm) {
+            const allTerms = Object.keys(terminler);
+            const similar = [];
+            
+            // Eyni hərflə başlayan
+            similar.push(...allTerms.filter(term => term.startsWith(searchTerm.charAt(0))).slice(0, 3));
+            
+            // Hissəvi uyğunluq
+            similar.push(...allTerms.filter(term => 
+                term.includes(searchTerm) || searchTerm.includes(term)
+            ).slice(0, 3));
+            
+            // Populyar terminlər
+            similar.push(...allTerms.filter(term => terminler[term].popular).slice(0, 3));
+            
+            return [...new Set(similar)].slice(0, 6);
+        }
+
+        // Favorites functionality
+        function toggleFavorite(term) {
+            const index = favorites.indexOf(term);
+            if (index > -1) {
+                favorites.splice(index, 1);
+                showNotification(`"${term}" favorilər siyahısından silindi`, 'info');
+            } else {
+                favorites.push(term);
+                showNotification(`"${term}" favoritlərə əlavə edildi`, 'success');
+            }
+            
+            saveData();
+            updateStats();
+            updateFavorites();
+            
+            // Re-render current result if it's the same term
+            if (axtarishInput.value.toLowerCase().trim() === term) {
+                terminiTap();
+            }
+        }
+
+        // History management
+        function addToHistory(term) {
+            const historyItem = {
+                term: term,
+                timestamp: new Date().toLocaleString('az-AZ'),
+                found: !!findTerm(term)
+            };
+            
+            // Remove if already exists
+            searchHistory = searchHistory.filter(item => item.term !== term);
+            
+            // Add to beginning
+            searchHistory.unshift(historyItem);
+            
+            // Keep only last 50
+            searchHistory = searchHistory.slice(0, 50);
+        }
+
+        function removeFromHistory(term) {
+            searchHistory = searchHistory.filter(item => item.term !== term);
+            saveData();
+            updateHistory();
+            showNotification('Tarixçədən silindi', 'info');
+        }
+
+        // Tab functionality
+        function switchTab(tabName) {
+            // Update active tab
+            tabs.forEach(t => t.classList.remove('active'));
+            document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+            
+            // Show corresponding content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.style.display = 'none';
+            });
+            
+            const targetContent = document.getElementById(tabName + 'Content');
+            if (targetContent) {
+                targetContent.style.display = 'block';
+                
+                // Load content based on tab
+                switch(tabName) {
+                    case 'history':
+                        updateHistory();
+                        break;
+                    case 'favorites':
+                        updateFavorites();
+                        break;
+                    case 'categories':
+                        showCategories();
+                        break;
+                    case 'all':
+                        showAllTerms();
+                        break;
+                }
+            }
+        }
+
+        // Update functions for different tabs
+        function updateHistory() {
+            const historyList = document.getElementById('historyList');
+            
+            if (searchHistory.length === 0) {
+                historyList.innerHTML = `
+                    <div class="empty-state">
+                        <div class="icon">📝</div>
+                        <h3>Hələ heç bir axtarış aparılmayıb</h3>
+                        <p>Terminlər axtardıqca burada görünəcək</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            historyList.innerHTML = searchHistory.map(item => `
+                <div class="history-item" onclick="searchTerm('${item.term}')">
+                    <div class="item-content">
+                        <div class="item-title">${item.term}</div>
+                        <div class="item-description">
+                            ${item.found ? '✅ Tapıldı' : '❌ Tapılmadı'}
+                        </div>
+                        <div class="item-meta">${item.timestamp}</div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn btn-small btn-primary" onclick="event.stopPropagation(); searchTerm('${item.term}')">
+                            🔍 Axtar
+                        </button>
+                        <button class="btn btn-small btn-secondary" onclick="event.stopPropagation(); removeFromHistory('${item.term}')">
+                            🗑️ Sil
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function updateFavorites() {
+            const favoritesList = document.getElementById('favoritesList');
+            
+            if (favorites.length === 0) {
+                favoritesList.innerHTML = `
+                    <div class="empty-state">
+                        <div class="icon">⭐</div>
+                        <h3>Hələ favori yoxdur</h3>
+                        <p>Bəyəndiyiniz terminləri ⭐ düyməsi ilə favorilərə əlavə edin</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            favoritesList.innerHTML = favorites.map(term => {
+                const data = terminler[term] || { definition: 'Məlumat tapılmadı', category: 'ümumi' };
+                const category = kateqoriyalar[data.category] || { name: 'Ümumi', icon: '📝' };
+                
+                return `
+                    <div class="favorite-item" onclick="searchTerm('${term}')">
+                        <div class="item-content">
+                            <div class="item-title">${term}</div>
+                            <div class="item-description">${data.definition.substring(0, 100)}...</div>
+                            <div class="item-meta">${category.icon} ${category.name}</div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn btn-small btn-primary" onclick="event.stopPropagation(); searchTerm('${term}')">
+                                🔍 Axtar
+                            </button>
+                            <button class="btn btn-small btn-secondary" onclick="event.stopPropagation(); toggleFavorite('${term}')">
+                                🗑️ Sil
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function showCategories() {
+            const categoriesList = document.getElementById('categoriesList');
+            
+            categoriesList.innerHTML = Object.entries(kateqoriyalar).map(([key, category]) => {
+                const termCount = Object.values(terminler).filter(term => term.category === key).length;
+                
+                return `
+                    <div class="favorite-item" onclick="filterByCategory('${key}')">
+                        <div class="item-content">
+                            <div class="item-title" style="color: ${category.color}">
+                                ${category.icon} ${category.name}
+                            </div>
+                            <div class="item-description">${termCount} termin mövcuddur</div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn btn-small btn-primary" onclick="event.stopPropagation(); filterByCategory('${key}')">
+                                👁️ Göstər
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function showAllTerms() {
+            const allTermsList = document.getElementById('allTermsList');
+            let filteredTerms = Object.entries(terminler);
+            
+            // Apply category filter
+            if (currentFilter.category) {
+                filteredTerms = filteredTerms.filter(([key, data]) => data.category === currentFilter.category);
+            }
+            
+            // Apply sorting
+            switch(currentFilter.sort) {
+                case 'popular':
+                    filteredTerms.sort(([a, dataA], [b, dataB]) => {
+                        if (dataA.popular && !dataB.popular) return -1;
+                        if (!dataA.popular && dataB.popular) return 1;
+                        return a.localeCompare(b);
+                    });
+                    break;
+                case 'recent':
+                    // For demo purposes, we'll randomize
+                    filteredTerms.sort(() => Math.random() - 0.5);
+                    break;
+                default: // alphabetical
+                    filteredTerms.sort(([a], [b]) => a.localeCompare(b));
+            }
+            
+            document.getElementById('allTermsCount').textContent = `(${filteredTerms.length})`;
+            
+            allTermsList.innerHTML = filteredTerms.map(([term, data]) => {
+                const category = kateqoriyalar[data.category] || { name: 'Ümumi', icon: '📝', color: '#666' };
+                const isFavorite = favorites.includes(term);
+                
+                return `
+                    <div class="term-item" onclick="searchTerm('${term}')">
+                        <div class="item-content">
+                            <div class="item-title">${term}</div>
+                            <div class="item-description">${data.definition}</div>
+                            <div class="item-meta">
+                                <span style="color: ${category.color}">${category.icon} ${category.name}</span>
+                                ${data.popular ? ' • 🔥 Populyar' : ''}
+                            </div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn btn-small btn-primary" onclick="event.stopPropagation(); searchTerm('${term}')">
+                                🔍 Axtar
+                            </button>
+                            <button class="btn btn-small ${isFavorite ? 'btn-primary' : 'btn-secondary'}" 
+                                    onclick="event.stopPropagation(); toggleFavorite('${term}')">
+                                ${isFavorite ? '⭐' : '☆'} Favori
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Utility functions
+        function filterByCategory(categoryKey) {
+            currentFilter.category = categoryKey;
+            document.getElementById('categoryFilter').value = categoryKey;
+            switchTab('all');
+        }
+
+        function updateStats() {
+            document.getElementById('totalTerms').textContent = Object.keys(terminler).length;
+            document.getElementById('searchCount').textContent = searchCount;
+            document.getElementById('favoriteCount').textContent = favorites.length;
+            document.getElementById('categoryCount').textContent = Object.keys(kateqoriyalar).length;
+        }
+
+        function generateSuggestions() {
+            const popularTerms = Object.entries(terminler)
+                .filter(([key, data]) => data.popular)
+                .map(([key]) => key)
+                .slice(0, 8);
+            
+            suggestions.innerHTML = popularTerms.map(term => 
+                `<span class="suggestion-chip" onclick="searchTerm('${term}')">${term}</span>`
+            ).join('');
+        }
+
+        function getRandomTerm() {
+            const termKeys = Object.keys(terminler);
+            const randomTerm = termKeys[Math.floor(Math.random() * termKeys.length)];
+            searchTerm(randomTerm);
+        }
+
+        function showPopularTerms() {
+            const popularTerms = Object.entries(terminler)
+                .filter(([key, data]) => data.popular)
+                .map(([key]) => key);
+            
+            suggestions.innerHTML = popularTerms.map(term => 
+                `<span class="suggestion-chip" onclick="searchTerm('${term}')">${term}</span>`
+            ).join('');
+        }
+
+        // Additional features
+        function shareTerm(term) {
+            const data = terminler[term];
+            const shareText = `${term}: ${data.definition} - Hüquqi Lüğət`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: term,
+                    text: shareText,
+                    url: window.location.href
+                });
+            } else {
+                // Fallback - copy to clipboard
+                navigator.clipboard.writeText(shareText).then(() => {
+                    showNotification('Termin kopyalandı!', 'success');
+                });
+            }
+        }
+
+        function exportFavorites() {
+            if (favorites.length === 0) {
+                showNotification('Favori terminlər yoxdur', 'warning');
+                return;
+            }
+            
+            const exportData = favorites.map(term => {
+                const data = terminler[term];
+                return `${term}: ${data ? data.definition : 'Məlumat tapılmadı'}`;
+            }).join('\n\n');
+            
+            const blob = new Blob([exportData], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'hukuki_lugat_favoritler.txt';
+            a.click();
+            URL.revokeObjectURL(url);
+            
+            showNotification('Favoritlər export edildi!', 'success');
+        }
+
+        function suggestNewTerm(term) {
+            showNotification(`"${term}" terminin əlavə edilməsi təklifi qeydə alındı`, 'info');
+        }
+
+        function getTermViews(term) {
+            return Math.floor(Math.random() * 1000) + 50; // Demo məqsədi üçün
+        }
+
+        function incrementTermViews(term) {
+            // Həqiqi tətbiqdə burada statistika artırılacaq
+        }
+
+        // Notification system
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                padding: 15px 20px;
+                border-radius: 10px;
+                color: white;
+                font-weight: 500;
+                z-index: 10000;
+                animation: slideInRight 0.3s ease;
+                max-width: 300px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            `;
+            
+            const colors = {
+                success: '#4CAF50',
+                error: '#f44336',
+                warning: '#ff9800',
+                info: '#2196f3'
+            };
+            
+            notification.style.backgroundColor = colors[type] || colors.info;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOutRight 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // PWA functionality
+        function handleInstallPrompt(e) {
+            e.preventDefault();
+            window.deferredPrompt = e;
+            document.getElementById('installPrompt').classList.add('show');
+        }
+
+        function installApp() {
+            if (window.deferredPrompt) {
+                window.deferredPrompt.prompt();
+                window.deferredPrompt.userChoice.then((choiceResult) => {
+                    window.deferredPrompt = null;
+                    document.getElementById('installPrompt').classList.remove('show');
+                    if (choiceResult.outcome === 'accepted') {
+                        showNotification('Tətbiq quraşdırılır...', 'success');
+                    }
+                });
+            }
+        }
+
+        function dismissInstall() {
+            document.getElementById('installPrompt').classList.remove('show');
+        }
+
+        // Add CSS animations
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideInRight {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideOutRight {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Initialize default content
+        setTimeout(() => {
+            showAllTerms();
+        }, 100);
+
+    </script>
+</body>
+</html>
